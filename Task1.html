@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Task 1</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        section {
+            scroll-margin-top: 0px;
+        }
+
+        .main-header {
+            padding: 10px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #eee;
+            color: black;
+        }
+
+        .logo {
+
+            text-align: center;
+        }
+
+        .logo img {
+            width: 50px;
+            height: auto;
+        }
+
+        .nav-links {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #000000;
+        }
+
+        .nav-links a:hover {
+            color: red;
+        }
+
+        .hero {
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+
+            background-image: url(images/background.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .hero h1 {
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        .hero p {
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .hero button {
+            background-color: rgb(175, 1, 1);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            padding: 5px 30px;
+        }
+
+        .hero button:hover {
+            background-color: rgb(255, 97, 97);
+            color: #e7e7e7;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 500;
+            padding: 5px 30px;
+            transition: background-color 0.5s ease;
+        }
+
+        .services {
+            background-color: #f5f5f5;
+            height: 1490px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+
+        }
+
+        .services h2 {
+            margin-top: 30px;
+            margin-bottom: 0;
+        }
+
+        .cards {
+            width: 85%;
+            height: 1430px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 2px solid #ff7474;
+            gap: 30px;
+
+        }
+
+        .card {
+            background-color: #e7e7e7;
+            width: 90%;
+            height: 200px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 10px #ffa9a9;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+        }
+
+        .card h3 {
+            margin-bottom: 0px;
+        }
+
+        .card:hover {
+            box-shadow: 0 10px 20px #ff7474;
+            transform: translateY(-5px);
+        }
+
+        .cards img {
+            width: 50px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+
+        .about {
+            background-color: #f5f5f5;
+            height: 560px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .about-cards {
+            margin-top: 0px;
+            width: 80%;
+            height: 480px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+        }
+
+        .about-image {
+            width: 95%;
+            height: 260px;
+            background-image: url(images/meeting.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            width: 90%;
+
+        }
+
+        .upper-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-bottom: 2px solid #ff7474;
+
+        }
+
+        .upper-text h2 {
+            margin-bottom: 0px;
+
+        }
+
+        .lower-text p {
+            text-align: center;
+        }
+
+        footer {
+            background-color: #000000;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 70px;
+            font-size: 0.8rem;
+        }
+
+        footer a {
+            text-decoration: none;
+            color: red;
+        }
+
+        
+
+
+        @media (min-width: 577px) {
+
+            .hero {
+                height: 400px;
+            }
+
+            .main-header {
+                display: flex;
+                padding: 0px;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .logo {
+
+                margin-left: 4%;
+            }
+
+            .navbar {
+                margin-right: 5%;
+                margin-bottom: 0.5%;
+            }
+
+            .nav-links {
+                list-style: none;
+                display: flex;
+                flex-direction: row;
+                gap: 35px;
+            }
+
+
+
+            .hero h1 {
+                font-size: 45px;
+                margin-bottom: 15px;
+            }
+
+            .hero p {
+                font-size: 18px;
+                margin-bottom: 20px;
+            }
+
+            .hero button {
+                font-size: 1.2rem;
+                padding: 6px 40px;
+            }
+
+            .hero button:hover {
+                font-size: 1.2rem;
+                padding: 6px 40px;
+            }
+
+
+            .services {
+                height: 930px;
+            }
+
+            .services h2 {
+                margin-bottom: 20px;
+            }
+
+            .cards {
+                height: 850px;
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-around;
+            }
+
+            .card {
+                width: 40%;
+            }
+
+
+            .cards img {
+                width: 55px;
+            }
+
+            .about {
+                background-color: #f5f5f5;
+                height: 330px;
+            }
+
+            .about-cards {
+                margin-top: 0;
+                width: 82%;
+                height: 260px;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                gap: 30px;
+            }
+
+            .about-image {
+                width: 95%;
+                height: 260px;
+                background-image: url(images/meeting.jpg);
+                background-repeat: no-repeat;
+                background-size: cover;
+                border-radius: 10px;
+            }
+
+            .about-text {
+                width: 90%;
+            }
+
+            .upper-text {
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                border-bottom: 2px solid #ff7474;
+            }
+
+            .upper-text h2 {
+                margin-bottom: 0px;
+            }
+
+            .lower-text p {
+                text-align: left;
+            }
+
+            footer {
+                font-size: 0.9rem;
+            }
+
+        }
+
+        @media (min-width: 993px) {
+            .main-header {
+                display: flex;
+                padding: 0px;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            .logo {
+
+                margin-left: 3.5%;
+            }
+
+
+            .navbar {
+                margin-right: 6%;
+                margin-bottom: 0.5%;
+            }
+
+            .nav-links {
+                list-style: none;
+                display: flex;
+                flex-direction: row;
+                gap: 35px;
+            }
+
+
+            .hero h1 {
+                font-size: 60px;
+                margin-bottom: 10px;
+            }
+
+            .hero p {
+                font-size: 22px;
+                margin-bottom: 25px;
+            }
+
+            .hero button {
+                font-size: 1.4rem;
+                padding: 7px 55px;
+            }
+
+            .hero button:hover {
+                font-size: 1.4rem;
+                padding: 7px 55px;
+            }
+
+            .services {
+                height: 655px;
+            }
+
+            .services h2 {
+                margin-top: 30px;
+                margin-bottom: 0;
+                font-size: 2.2rem;
+
+            }
+
+            .cards {
+                height: 580px;
+                display: flex;
+                flex-direction: row;
+                gap: 40px;
+            }
+
+            .card {
+                width: 28%;
+            }
+
+            .card h3 {
+                font-size: 1.4rem;
+            }
+
+            .cards img {
+                width: 60px;
+                margin-bottom: 0;
+            }
+
+            footer {
+                font-size: 1rem;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo"><img class="logo-img" src="images/logo.png" alt="logo"></div>
+
+       
+
+        <nav class="navbar"></nav>
+            <ul class="nav-links">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Services">Services</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="Home">
+        <h1>Welcome to Our Website</h1>
+        <p>Creating responsive and modern web designs.</p>
+        <button>Get Started</button>
+    </section>
+
+    <section class="services" id="Services">
+        <h2>Our Services</h2>
+        <div class="cards">
+
+            <div class="card">
+                <img src="images/setting.png" alt="setting">
+                <h3>Service One</h3>
+                <p>Description od service one.</p>
+            </div>
+            <div class="card">
+                <img src="images/code.webp" alt="code">
+                <h3>Service Two</h3>
+                <p>Description od service Two.</p>
+            </div>
+            <div class="card">
+                <img src="images/signal.png" alt="signal">
+                <h3>Service Three</h3>
+                <p>Description od service Three.</p>
+            </div>
+            <div class="card">
+                <img src="images/setting.png" alt="setting">
+                <h3>Service One</h3>
+                <p>Description od service one.</p>
+            </div>
+            <div class="card">
+                <img src="images/code.webp" alt="code">
+                <h3>Service Two</h3>
+                <p>Description od service Two.</p>
+            </div>
+            <div class="card">
+                <img src="images/signal.png" alt="signal">
+                <h3>Service Three</h3>
+                <p>Description od service Three.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="about" id="About">
+        <div class="about-cards">
+            <div class="about-image"></div>
+            <div class="about-text">
+                <div class="upper-text">
+                    <h2>About Us</h2>
+                    <h4>Learn more about our company.</h4>
+                </div>
+                <div class="lower-text">
+                    <p>We are a dedicated team providing high quality web solutions.
+                        Our goal is to help your business grow and succeed online.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+        <p>&copy; 2026 <a href="https://www.linkedin.com/in/hussamkhaled01/" target="_blank">Hussam Khaled</a>. All
+            Rights Reserved. </p>
+    </footer>
+
+</body>
+
+</html>
